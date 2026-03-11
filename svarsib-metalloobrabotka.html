@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Металлообработка в Сургуте — лазерная резка, гибка, рубка металла | Сварсиб</title>
+<meta name="description" content="Металлообработка на оборудовании с ЧПУ в Сургуте: лазерная резка листа и трубы, гибка, рубка, дробеструйная очистка, окраска. Заказ от 1 детали. ☎ +7 (3462) 55-05-83">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"Металлообработка","provider":{"@type":"LocalBusiness","name":"Сварсиб","telephone":"+7-3462-55-05-83","address":{"@type":"PostalAddress","streetAddress":"ул. Промышленная, 20/2","addressLocality":"Сургут","addressRegion":"ХМАО","addressCountry":"RU"}},"areaServed":["Сургут","ХМАО","Тюменская область"],"serviceType":["Лазерная резка металла","Гибка металла","Рубка металла","Дробеструйная обработка","Окраска металлоконструкций"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какая минимальная партия для заказа металлообработки?","acceptedAnswer":{"@type":"Answer","text":"Принимаем заказы от 1 детали."}},{"@type":"Question","name":"Сколько стоит лазерная резка металла в Сургуте?","acceptedAnswer":{"@type":"Answer","text":"От 80 руб/пог. м по чёрному металлу. Расчёт по чертежам DXF/DWG за 1 рабочий день."}},{"@type":"Question","name":"В каком формате передавать чертежи?","acceptedAnswer":{"@type":"Answer","text":"Принимаем DXF, DWG, PDF, STEP. Нет чертежей — разработаем по эскизу."}},{"@type":"Question","name":"Нужна ли дробеструйная обработка перед покраской?","acceptedAnswer":{"@type":"Answer","text":"Рекомендуем для конструкций на открытом воздухе. Степень очистки Sa 2.5 по ISO 8501-1 обеспечивает адгезию в 2–3 раза выше."}},{"@type":"Question","name":"Есть ли доставка по ХМАО?","acceptedAnswer":{"@type":"Answer","text":"Да, доставляем по Сургуту и ХМАО. Самовывоз: ул. Промышленная, 20/2."}}]}
+</script>
+
+<style>
+/* ─── RESET ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'PT Sans', sans-serif; color: #1e1e1e; background: #fff; font-size: 15px; line-height: 1.6; }
+
+/* ─── DEMO HEADER (удалить при интеграции) ─── */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0 24px;
+  position: sticky; top: 0; z-index: 100;
+}
+.header-top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 0; border-bottom: 1px solid #f0f0f0;
+  max-width: 1200px; margin: 0 auto;
+}
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo-text { font-family: 'Oswald', sans-serif; font-size: 26px; font-weight: 700; color: #1e1e1e; text-transform: lowercase; letter-spacing: -0.5px; }
+.logo-text span { color: #d42b2b; }
+.logo-tagline { font-size: 11px; color: #888; max-width: 180px; line-height: 1.3; }
+.header-contact { display: flex; align-items: center; gap: 16px; }
+.header-address { font-size: 12px; color: #888; }
+.header-phone { font-size: 16px; font-weight: 700; color: #1e1e1e; text-decoration: none; }
+.btn-call { background: #d42b2b; color: #fff; font-size: 13px; font-weight: 700; padding: 9px 20px; text-decoration: none; border-radius: 2px; white-space: nowrap; }
+.btn-call:hover { background: #b52020; }
+.header-nav { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 0; }
+.header-nav a { font-size: 13px; color: #1e1e1e; text-decoration: none; padding: 12px 16px; display: flex; align-items: center; gap: 4px; }
+.header-nav a:hover, .header-nav a.active { color: #d42b2b; }
+.header-search { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.header-search input { border: 1px solid #ddd; padding: 6px 12px; font-size: 13px; width: 160px; }
+
+/* ─── LAYOUT ─── */
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* ─── BREADCRUMB ─── */
+.breadcrumb-bar { padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+.breadcrumb { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #888; }
+.breadcrumb a { color: #888; text-decoration: none; }
+.breadcrumb a:hover { color: #d42b2b; }
+.breadcrumb-sep { color: #ccc; }
+
+/* ─── PAGE INTRO ─── */
+.page-intro { padding: 28px 0 32px; }
+.page-intro h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1e1e1e;
+  letter-spacing: 0.3px;
+  margin-bottom: 12px;
+  line-height: 1.1;
+}
+.page-intro-body { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: start; }
+.page-intro p { font-size: 14px; color: #555; max-width: 620px; line-height: 1.7; }
+.intro-chips { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; flex-shrink: 0; }
+.chip { display: flex; align-items: center; gap: 8px; border: 1px solid #e5e5e5; padding: 8px 14px; font-size: 13px; color: #1e1e1e; white-space: nowrap; background: #fafafa; }
+.chip strong { color: #d42b2b; font-size: 14px; }
+.btn-main { background: #d42b2b; color: #fff; font-size: 13px; font-weight: 700; padding: 11px 24px; text-decoration: none; display: inline-block; border-radius: 2px; margin-top: 4px; }
+.btn-main:hover { background: #b52020; }
+
+/* ─── STATS BAR ─── */
+.stats-bar { background: #1e2332; }
+.stats-bar-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stat { padding: 14px 20px; border-right: 1px solid rgba(255,255,255,.06); display: flex; align-items: center; gap: 10px; }
+.stat:last-child { border-right: none; }
+.stat-num { font-family: 'Oswald', sans-serif; font-size: 20px; font-weight: 700; color: #d42b2b; line-height: 1; white-space: nowrap; }
+.stat-lbl { font-size: 11.5px; color: #a0a6b8; line-height: 1.4; }
+
+/* ─── SECTION COMMON ─── */
+.section { padding: 48px 0; }
+.section-alt { background: #f7f8fb; }
+.section-dark { background: #1e2332; }
+.section-head { margin-bottom: 28px; }
+.section-label { font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #d42b2b; font-weight: 700; display: block; margin-bottom: 6px; }
+.section-title { font-family: 'Oswald', sans-serif; font-size: clamp(20px, 2.5vw, 28px); font-weight: 700; text-transform: uppercase; color: #1e1e1e; line-height: 1.1; }
+.section-dark .section-title { color: #fff; }
+.section-title em { color: #d42b2b; font-style: normal; }
+.section-desc { font-size: 14px; color: #666; max-width: 600px; margin-top: 10px; line-height: 1.65; }
+.section-dark .section-desc { color: #a0a6b8; }
+
+/* ─── SERVICE CARDS (photo style как на сайте) ─── */
+.services-section { padding: 40px 0 48px; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.service-card {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #1e2332;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .2s;
+  text-decoration: none;
+  color: inherit;
+}
+.service-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,.18); }
+.service-card-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+  filter: brightness(.82);
+  transition: filter .2s;
+}
+.service-card:hover .service-card-img { filter: brightness(.65); }
+
+/* Placeholder image with gradient */
+.service-card-placeholder {
+  width: 100%; aspect-ratio: 4/3;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 48px;
+  transition: opacity .2s;
+}
+.service-card:hover .service-card-placeholder { opacity: .7; }
+
+.service-card-body {
+  padding: 14px 16px 18px;
+  background: #1e2332;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.service-card-name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  letter-spacing: .3px;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.service-card-desc {
+  font-size: 12.5px;
+  color: #a0a6b8;
+  line-height: 1.55;
+  margin-bottom: 12px;
+  flex: 1;
+}
+.service-card-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 12px; }
+.stag { font-size: 10.5px; background: rgba(255,255,255,.08); color: #c0c6d8; padding: 3px 8px; border-radius: 2px; }
+.service-card-link {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #d42b2b;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.service-card-link::after { content: '→'; }
+.service-card-link:hover { color: #ff4040; }
+
+/* Bg colors per card */
+.c1 .service-card-placeholder { background: linear-gradient(135deg,#2a1f1f,#1e2332); }
+.c2 .service-card-placeholder { background: linear-gradient(135deg,#1f2a1f,#1e2332); }
+.c3 .service-card-placeholder { background: linear-gradient(135deg,#1f1f2a,#1e2332); }
+.c4 .service-card-placeholder { background: linear-gradient(135deg,#2a2a1f,#1e2332); }
+.c5 .service-card-placeholder { background: linear-gradient(135deg,#1f2a2a,#1e2332); }
+.c6 .service-card-placeholder { background: linear-gradient(135deg,#2a1f2a,#1e2332); }
+
+/* ─── PRICE TABLE ─── */
+.price-note { font-size: 13px; color: #888; font-style: italic; margin-top: 8px; }
+.tbl-wrap { overflow-x: auto; margin-top: 28px; }
+table.ptbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.ptbl thead tr { background: #1e2332; }
+.ptbl th { font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 13px 16px; text-align: left; color: #a0a6b8; font-weight: 600; white-space: nowrap; }
+.ptbl th:last-child { text-align: right; }
+.ptbl tbody tr { border-bottom: 1px solid #eee; }
+.ptbl tbody tr:hover { background: #fafbff; }
+.ptbl td { padding: 13px 16px; color: #1e1e1e; vertical-align: middle; }
+.ptbl td:last-child { text-align: right; font-family: 'Oswald', sans-serif; font-size: 16px; font-weight: 600; color: #d42b2b; white-space: nowrap; }
+.pname { font-weight: 700; color: #1e1e1e; display: block; }
+.pnote { font-size: 11.5px; color: #888; display: block; margin-top: 2px; }
+.psub { font-size: 11px; color: #aaa; font-family: 'PT Sans', sans-serif; font-weight: 400; display: block; }
+.pcta { background: #f5f6fb; }
+.pcta td { padding: 16px; font-size: 13px; color: #888; }
+.pcta a { color: #d42b2b; font-weight: 700; text-decoration: none; }
+
+/* ─── ADVANTAGES ─── */
+.adv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.adv-item { display: flex; gap: 16px; align-items: flex-start; }
+.adv-num { font-family: 'Oswald', sans-serif; font-size: 36px; font-weight: 700; color: #d42b2b; line-height: 1; min-width: 70px; }
+.adv-title { font-family: 'Oswald', sans-serif; font-size: 14px; font-weight: 600; text-transform: uppercase; margin-bottom: 5px; color: #fff; letter-spacing: .3px; }
+.adv-desc { font-size: 13px; color: #a0a6b8; line-height: 1.6; }
+
+/* ─── PROCESS (photo style как на сайте) ─── */
+.process-section { background: #1e2332; padding: 52px 0; }
+.process-title-block { text-align: center; margin-bottom: 32px; }
+.process-title { font-family: 'Oswald', sans-serif; font-size: clamp(22px, 2.8vw, 32px); font-weight: 700; text-transform: uppercase; color: #fff; }
+.process-title em { color: #d42b2b; font-style: normal; }
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.process-step {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #2a3045;
+}
+.process-step-placeholder {
+  width: 100%; aspect-ratio: 3/2;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 36px;
+}
+.p1 .process-step-placeholder { background: linear-gradient(135deg,#2a1f1f,#2a3045); }
+.p2 .process-step-placeholder { background: linear-gradient(135deg,#1f2a1f,#2a3045); }
+.p3 .process-step-placeholder { background: linear-gradient(135deg,#1f1f2a,#2a3045); }
+.p4 .process-step-placeholder { background: linear-gradient(135deg,#2a2a1f,#2a3045); }
+.p5 .process-step-placeholder { background: linear-gradient(135deg,#1f2a2a,#2a3045); }
+.p6 .process-step-placeholder { background: linear-gradient(135deg,#2a1f2a,#2a3045); }
+.p7 .process-step-placeholder { background: linear-gradient(135deg,#1f2020,#2a3045); }
+.p8 .process-step-placeholder { background: linear-gradient(135deg,#202020,#2a3045); }
+.process-step-num {
+  position: absolute;
+  top: 10px; left: 10px;
+  width: 26px; height: 26px;
+  background: #d42b2b;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+.process-step-body { padding: 12px 14px; }
+.process-step-title { font-family: 'Oswald', sans-serif; font-size: 12px; font-weight: 700; text-transform: uppercase; color: #fff; letter-spacing: .5px; margin-bottom: 4px; }
+.process-step-desc { font-size: 11.5px; color: #a0a6b8; line-height: 1.5; }
+
+/* ─── EQUIPMENT ─── */
+table.eqtbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.eqtbl th { font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 11px 14px; text-align: left; background: #f0f1f7; color: #888; border-bottom: 2px solid #e0e0ea; font-weight: 600; }
+.eqtbl td { padding: 12px 14px; border-bottom: 1px solid #eee; color: #1e1e1e; }
+.eqtbl tr:last-child td { border-bottom: none; }
+.eqtbl tbody tr:hover { background: #fafbff; }
+.eq-name { font-weight: 700; color: #1e1e1e; }
+
+/* ─── INDUSTRIES ─── */
+.ind-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.ind-item { background: #fff; border: 1px solid #e5e8f0; padding: 18px 20px; display: flex; align-items: flex-start; gap: 12px; transition: border-color .18s, box-shadow .18s; }
+.ind-item:hover { border-color: #d42b2b; box-shadow: 0 3px 12px rgba(0,0,0,.07); }
+.ind-ico { font-size: 20px; line-height: 1; min-width: 24px; }
+.ind-title { font-family: 'Oswald', sans-serif; font-size: 13px; font-weight: 600; text-transform: uppercase; margin-bottom: 3px; color: #1e1e1e; letter-spacing: .3px; }
+.ind-desc { font-size: 12.5px; color: #777; line-height: 1.5; }
+
+/* ─── SEO TEXT ─── */
+.seo-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 24px; }
+.seo-cols h3 { font-family: 'Oswald', sans-serif; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: .3px; margin: 20px 0 8px; color: #1e1e1e; }
+.seo-cols h3:first-child { margin-top: 0; }
+.seo-cols p { font-size: 13.5px; color: #666; line-height: 1.75; margin-bottom: 10px; }
+
+/* ─── FAQ ─── */
+.faq-list { margin-top: 28px; }
+.faq-item { border-bottom: 1px solid #eee; }
+.faq-q { font-size: 15px; font-weight: 700; padding: 16px 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #1e1e1e; user-select: none; }
+.faq-q:hover { color: #d42b2b; }
+.faq-arr { font-size: 18px; color: #d42b2b; transition: transform .22s; flex-shrink: 0; }
+.faq-item.open .faq-arr { transform: rotate(45deg); }
+.faq-a { font-size: 14px; color: #666; line-height: 1.7; padding-bottom: 16px; display: none; max-width: 840px; }
+.faq-item.open .faq-a { display: block; }
+
+/* ─── CTA FORM SECTION (как на сайте) ─── */
+.cta-section { background: #1e2332; padding: 52px 0; }
+.cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; max-width: 960px; margin: 0 auto; border-radius: 4px; overflow: hidden; }
+.cta-photo {
+  position: relative;
+  background: linear-gradient(135deg, #2a1e1e, #1e2332);
+  display: flex; align-items: flex-end; justify-content: center;
+  padding: 32px 24px 0;
+  min-height: 360px;
+  overflow: hidden;
+}
+.cta-photo-placeholder { font-size: 80px; position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); opacity: .6; }
+.cta-photo-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 80% at 50% 100%, rgba(212,43,43,.15), transparent); }
+.cta-form-block { background: #fff; padding: 36px 36px 40px; }
+.cta-form-title { font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase; color: #d42b2b; margin-bottom: 4px; }
+.cta-form-sub { font-family: 'Oswald', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase; color: #1e1e1e; margin-bottom: 20px; }
+.form-field { margin-bottom: 12px; }
+.form-field input, .form-field textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: 'PT Sans', sans-serif;
+  color: #1e1e1e;
+  outline: none;
+  transition: border-color .18s;
+  border-radius: 2px;
+}
+.form-field input:focus, .form-field textarea:focus { border-color: #d42b2b; }
+.form-field textarea { height: 72px; resize: vertical; }
+.form-attach { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #888; cursor: pointer; margin-bottom: 16px; border: 1px dashed #ddd; padding: 10px 14px; }
+.form-attach:hover { border-color: #d42b2b; color: #d42b2b; }
+.form-attach-ico { font-size: 16px; }
+.btn-submit { width: 100%; background: #d42b2b; color: #fff; font-size: 15px; font-weight: 700; padding: 13px; border: none; cursor: pointer; border-radius: 2px; font-family: 'PT Sans', sans-serif; transition: background .2s; }
+.btn-submit:hover { background: #b52020; }
+.form-policy { font-size: 11.5px; color: #aaa; margin-top: 10px; line-height: 1.5; }
+.form-policy a { color: #aaa; text-decoration: underline; }
+
+/* ─── DEMO FOOTER ─── */
+.site-footer { background: #1a1d26; padding: 0; }
+.footer-inner { display: grid; grid-template-columns: 1fr auto 1fr; gap: 40px; padding: 32px 24px; max-width: 1200px; margin: 0 auto; align-items: start; }
+.footer-nav-title { font-family: 'Oswald', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #888; margin-bottom: 12px; }
+.footer-nav a { display: block; font-size: 13px; color: #a0a6b8; text-decoration: none; margin-bottom: 8px; }
+.footer-nav a:hover { color: #d42b2b; }
+.footer-logo-block { text-align: center; }
+.footer-logo { font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 700; color: #fff; text-transform: lowercase; letter-spacing: -0.5px; }
+.footer-logo span { color: #d42b2b; }
+.footer-tagline { font-size: 11px; color: #666; margin-top: 4px; margin-bottom: 20px; }
+.footer-phone { font-size: 20px; font-weight: 700; color: #fff; text-decoration: none; display: block; margin-bottom: 12px; }
+.btn-footer { background: #d42b2b; color: #fff; font-size: 13px; font-weight: 700; padding: 10px 20px; text-decoration: none; display: inline-block; border-radius: 2px; }
+.footer-contacts { font-size: 13px; color: #888; }
+.footer-contacts div { margin-bottom: 8px; }
+.footer-contacts strong { color: #a0a6b8; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.06); padding: 14px 24px; max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; font-size: 12px; color: #555; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 960px) {
+  .page-intro-body { grid-template-columns: 1fr; }
+  .intro-chips { flex-direction: row; align-items: center; }
+  .stats-bar-inner { grid-template-columns: repeat(2,1fr); }
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .adv-grid { grid-template-columns: repeat(2,1fr); }
+  .process-grid { grid-template-columns: repeat(2,1fr); }
+  .ind-grid { grid-template-columns: repeat(2,1fr); }
+  .seo-cols { grid-template-columns: 1fr; gap: 0; }
+  .cta-grid { grid-template-columns: 1fr; }
+  .cta-photo { min-height: 200px; }
+  .footer-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .services-grid, .adv-grid, .ind-grid { grid-template-columns: 1fr; }
+  .header-nav { display: none; }
+  .cta-form-block { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ DEMO HEADER (удалить при интеграции) ═══ -->
+<header class="site-header">
+  <div class="header-top">
+    <a href="/" class="logo">
+      <div>
+        <div class="logo-text">свар<span>сиб</span></div>
+      </div>
+      <div class="logo-tagline">ИЗГОТОВЛЕНИЕ МЕТАЛЛОКОНСТРУКЦИЙ И МЕТАЛЛООБРАБОТКА</div>
+    </a>
+    <div class="header-contact">
+      <div class="header-address">Сургут, Промышленная 20/2</div>
+      <a href="tel:+73462550583" class="header-phone">+7 (3462) 55-05-83</a>
+      <a href="#cta" class="btn-call">Заказать звонок</a>
+    </div>
+  </div>
+  <nav class="header-nav">
+    <a href="#">Металлоконструкции ↓</a>
+    <a href="#" class="active">Металлообработка ↓</a>
+    <a href="#">Цены</a>
+    <a href="#">О компании</a>
+    <a href="#">Клиентам ↓</a>
+    <a href="#">Контакты</a>
+    <div class="header-search">
+      <input type="text" placeholder="Поиск по сайту">
+      <span>🔍</span>
+    </div>
+  </nav>
+</header>
+
+
+<!-- ═══ BREADCRUMB ═══ -->
+<div class="breadcrumb-bar">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Главная</a>
+      <span class="breadcrumb-sep">/</span>
+      <span>Металлообработка</span>
+    </nav>
+  </div>
+</div>
+
+
+<!-- ═══ H1 + ЛИД + МЕТА-CHIPS ═══ -->
+<div class="page-intro">
+  <div class="wrap">
+    <h1>Металлообработка</h1>
+    <div class="page-intro-body">
+      <div>
+        <p>
+          Компания «Сварсиб» выполняет полный цикл металлообработки в Сургуте: лазерная резка,
+          гибка, рубка, дробеструйная очистка и покраска. Работаем на станках с ЧПУ, принимаем
+          заказы от производственных предприятий и строительных организаций ХМАО.
+          Собственное производство с 2015 года — аттестованные технологии, расчёт по чертежам
+          DXF/DWG за 1 рабочий день, работаем с юридическими лицами по договору.
+        </p>
+      </div>
+      <!--<div class="intro-chips">
+        <div class="chip"><span>📐</span> <div>Заказ <strong>от 1 шт</strong></div></div>
+        <div class="chip"><span>⏱</span> <div>Расчёт за <strong>1 день</strong></div></div>
+        <a href="#cta" class="btn-main">Оставить заявку</a>
+      </div>-->
+    </div>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="wrap">
+    <div class="stats-bar-inner">
+      <div class="stat"><div class="stat-num">11+</div><div class="stat-lbl">лет работы<br>в ХМАО</div></div>
+      <div class="stat"><div class="stat-num">6</div><div class="stat-lbl">видов<br>обработки</div></div>
+      <div class="stat"><div class="stat-num">ЧПУ</div><div class="stat-lbl">всё оборудование<br>с программным управлением</div></div>
+      <div class="stat"><div class="stat-num">НАКС</div><div class="stat-lbl">аттестованные<br>технологии сварки</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══ КАРТОЧКИ УСЛУГ ═══ -->
+<section class="services-section" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Наши услуги</span>
+      <h2 class="section-title">Наши услуги металлообработки</h2>
+      <p class="section-desc">Все виды обработки — на собственном производственном участке в Сургуте. Принимаем чертежи DXF, DWG, PDF, STEP.</p>
+    </div>
+    <div class="services-grid">
+
+      <a href="/metalloobrabotka/gibka-metalla/" class="service-card c1">
+        <div class="service-card-placeholder">⚙️</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Гибка металла</div>
+          <div class="service-card-desc">Гибка металла на листогибочном прессе с ЧПУ. Выполняем гибку листового проката, профиля и труб с точным соблюдением заданных углов.</div>
+          <div class="service-card-tags">
+            <span class="stag">Лист до 6 мм</span><span class="stag">Сталь / нж</span><span class="stag">Длина гиба до 3100 мм</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+      <a href="/metalloobrabotka/lazernaya-rezka-listovogo-metalloprokata/" class="service-card c2">
+        <div class="service-card-placeholder">⚡</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Лазерная резка листового металлопроката</div>
+          <div class="service-card-desc">Лазерная резка листового металла на волоконном лазере. Выполняем высокоточный раскрой чёрной стали, нержавейки и алюминия с минимальной зоной термического влияния. Зона реза 0,2–0,5 мм, сложные контуры без заусенцев.</div>
+          <div class="service-card-tags">
+            <span class="stag">Точность ±0,1 мм</span><span class="stag">Ст / нж / Al</span><span class="stag">Лист до 3000×1500 мм</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+      <a href="/metalloobrabotka/okraska-metallokonstruktsiy/" class="service-card c3">
+        <div class="service-card-placeholder">🎨</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Окраска металлоконструкций</div>
+          <div class="service-card-desc">Антикоррозионная покраска в собственной камере. Грунт + финишный слой по системе ЛКМ. Для климата ХМАО (до –50°C).</div>
+          <div class="service-card-tags">
+            <span class="stag">Грунт + финиш</span><span class="stag">Работа при низких температурах</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+      <a href="/metalloobrabotka/rubka-listovogo-metalla/" class="service-card c4">
+        <div class="service-card-placeholder">✂️</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Рубка листового металла</div>
+          <div class="service-card-desc">Поперечная и продольная резка гильотинными ножницами с ЧПУ. Нарезка заготовок в размер для сварки, гибки и мехобработки.</div>
+          <div class="service-card-tags">
+            <span class="stag">Ширина до 3000 мм</span><span class="stag">Толщина до 10 мм</span><span class="stag">ЧПУ</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+      <a href="/metalloobrabotka/lazernaya-rezka-profilya-i-truby/" class="service-card c5">
+        <div class="service-card-placeholder">🔩</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Лазерная резка профиля и трубы</div>
+          <div class="service-card-desc">Резка круглых и профильных труб, швеллеров. Торцовка, отверстия, сложные сопряжения. Заготовки под сварку без слесарной доработки.</div>
+          <div class="service-card-tags">
+            <span class="stag">Ø 20–200 мм</span><span class="stag">Длина до 6 м</span><span class="stag">Сложные соединения</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+      <a href="/metalloobrabotka/drobestruynaya-obrabotka-poverkhnosti-metalla/" class="service-card c6">
+        <div class="service-card-placeholder">💨</div>
+        <div class="service-card-body">
+          <div class="service-card-name">Дробеструйная обработка поверхности металла</div>
+          <div class="service-card-desc">Очистка от окалины, ржавчины и загрязнений перед покраской. Степень Sa 2.5 по ISO 8501-1. Адгезия покрытия повышается в 2–3 раза.</div>
+          <div class="service-card-tags">
+            <span class="stag">Sa 2.5 (ISO 8501-1)</span><span class="stag">Металлоконструкции до 12 м</span>
+          </div>
+          <span class="service-card-link">Подробнее</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ЦЕНЫ ═══ -->
+<section class="section section-alt" id="prices">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Стоимость услуг</span>
+      <h2 class="section-title">Цены на металлообработку <em>в Сургуте</em></h2>
+      <p class="section-desc">Ориентировочные цены. Точная стоимость рассчитывается по чертежам или ТЗ в течение 1 рабочего дня.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="ptbl">
+        <thead>
+          <tr>
+            <th style="width:28%">Услуга</th>
+            <th style="width:28%">Параметры обработки</th>
+            <th style="width:18%">Материал</th>
+            <th style="width:26%">Цена от</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="pname">Лазерная резка листа</span><span class="pnote">Раскрой по контуру DXF/DWG</span></td><td>Толщина 1–20 мм<br>Формат до 3000×1500 мм</td><td>Ст3, нержавейка, Алюминий</td><td>от 80 руб/пог. м<span class="psub">нержавейка — от 150 руб</span></td></tr>
+          <tr><td><span class="pname">Лазерная резка трубы и профиля</span><span class="pnote">Торцовка, отверстия, сопряжения</span></td><td>Ø 20–200 мм, L до 6 м<br>Профиль до 150×150 мм</td><td>Чёрная сталь, нержавейка</td><td>от 120 руб/рез<span class="psub">сложные сопряжения — по запросу</span></td></tr>
+          <tr><td><span class="pname">Гибка металла</span><span class="pnote">Листогибочный пресс с ЧПУ</span></td><td>Длина гиба до 3100 мм, до 6 мм</td><td>Сталь, нержавейка, Алюминий</td><td>от 60 руб/гиб<span class="psub">с учётом наладки</span></td></tr>
+          <tr><td><span class="pname">Рубка листового металла</span><span class="pnote">Гильотина с ЧПУ, нарезка в размер</span></td><td>Ширина до 3000 мм, до 10 мм</td><td>Чёрный металл</td><td>от 40 руб/рез<span class="psub">объём — скидка</span></td></tr>
+          <tr><td><span class="pname">Дробеструйная обработка</span><span class="pnote">Очистка до степени Sa 2.5</span></td><td>Конструкции до 12 м</td><td>Сталь, чугун</td><td>от 180 руб/м²<span class="psub">вкл. позиционирование</span></td></tr>
+          <tr><td><span class="pname">Окраска металлоконструкций</span><span class="pnote">Грунт + финишный слой</span></td><td>Конструкции до 12 м</td><td>Любые металлоконструкции</td><td>от 220 руб/м²<span class="psub">система ЛКМ по согласованию</span></td></tr>
+          <tr class="pcta"><td colspan="4">💬 Цены ориентировочные. <a href="#cta">Отправьте чертёж — рассчитаем точную стоимость за 1 рабочий день →</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ПРЕИМУЩЕСТВА ═══ -->
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Почему выбирают нас</span>
+      <h2 class="section-title">Преимущества «Сварсиб»</h2>
+      <p class="section-desc">Работаем с 2015 года. Устойчивая база клиентов среди предприятий ХМАО и Тюменской области.</p>
+    </div>
+    <div class="adv-grid">
+      <div class="adv-item"><div class="adv-num">11+</div><div><div class="adv-title">Лет опыта в ХМАО</div><div class="adv-desc">Понимаем требования к антикоррозионной защите при климате –50°C и высокой влажности.</div></div></div>
+      <div class="adv-item"><div class="adv-num">ЧПУ</div><div><div class="adv-title">Всё оборудование с ЧПУ</div><div class="adv-desc">Лазеры, листогибочный пресс, гильотина — числовое программное управление. Стабильная точность серии.</div></div></div>
+      <div class="adv-item"><div class="adv-num">1</div><div><div class="adv-title">Один подрядчик — весь цикл</div><div class="adv-desc">Резка, гибка, дробеструй и окраска на одном производстве. Не нужно координировать нескольких поставщиков.</div></div></div>
+      <div class="adv-item"><div class="adv-num">1 д.</div><div><div class="adv-title">Расчёт за 1 рабочий день</div><div class="adv-desc">Загружаете DXF или DWG — получаете КП с ценой и сроком. Без длинных цепочек согласования.</div></div></div>
+      <div class="adv-item"><div class="adv-num">НАКС</div><div><div class="adv-title">Аттестованные технологии</div><div class="adv-desc">Сварочные технологии аттестованы в НАКС. Применяемое оборудование прошло аттестацию.</div></div></div>
+      <div class="adv-item"><div class="adv-num">B2B</div><div><div class="adv-title">Работаем с юрлицами</div><div class="adv-desc">Договор, полный пакет закрывающих документов. Входим в реестры поставщиков нефтегазовых компаний ХМАО.</div></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ЭТАПЫ ПРОИЗВОДСТВА (photo-card style) ═══ -->
+<section class="process-section" id="process">
+  <div class="wrap">
+    <div class="process-title-block">
+      <h2 class="process-title"><em>Этапы</em> производства</h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step p1">
+        <div class="process-step-placeholder">📋</div>
+        <div class="process-step-num">1</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Заявка и чертежи</div>
+          <div class="process-step-desc">Принимаем DXF, DWG, PDF, STEP или разрабатываем по эскизу.</div>
+        </div>
+      </div>
+      <div class="process-step p2">
+        <div class="process-step-placeholder">📦</div>
+        <div class="process-step-num">2</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Комплектация заказа</div>
+          <div class="process-step-desc">Подбор материала, программирование ЧПУ, оптимизация раскроя.</div>
+        </div>
+      </div>
+      <div class="process-step p3">
+        <div class="process-step-placeholder">✂️</div>
+        <div class="process-step-num">3</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Раскрой и подготовка</div>
+          <div class="process-step-desc">Лазерная резка листа и трубы, рубка гильотиной, гибка на прессе.</div>
+        </div>
+      </div>
+      <div class="process-step p4">
+        <div class="process-step-placeholder">🔥</div>
+        <div class="process-step-num">4</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Сборка и сварка</div>
+          <div class="process-step-desc">Сборка металлоконструкций по КД, сварка аттестованными технологиями НАКС.</div>
+        </div>
+      </div>
+      <div class="process-step p5">
+        <div class="process-step-placeholder">💨</div>
+        <div class="process-step-num">5</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Дробеструйная очистка</div>
+          <div class="process-step-desc">Очистка поверхности до степени Sa 2.5 по ISO 8501-1 перед покраской.</div>
+        </div>
+      </div>
+      <div class="process-step p6">
+        <div class="process-step-placeholder">🎨</div>
+        <div class="process-step-num">6</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Покраска</div>
+          <div class="process-step-desc">Нанесение антикоррозионного покрытия по системе ЛКМ в собственной камере.</div>
+        </div>
+      </div>
+      <div class="process-step p7">
+        <div class="process-step-placeholder">📦</div>
+        <div class="process-step-num">7</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Упаковка</div>
+          <div class="process-step-desc">Упаковка для защиты при транспортировке. Контроль соответствия чертежу.</div>
+        </div>
+      </div>
+      <div class="process-step p8">
+        <div class="process-step-placeholder">🚚</div>
+        <div class="process-step-num">8</div>
+        <div class="process-step-body">
+          <div class="process-step-title">Хранение и отгрузка</div>
+          <div class="process-step-desc">Самовывоз или доставка по Сургуту и ХМАО через транспортные компании.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ОБОРУДОВАНИЕ ═══ -->
+<section class="section" id="equipment">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Производственные возможности</span>
+      <h2 class="section-title">Оборудование и технические характеристики металлообработки</h2>
+      <p class="section-desc">Производство «СварСиб» в Сургуте оснащено оборудованием с ЧПУ для лазерной резки, гибки, рубки, дробеструйной обработки и окраски металлоконструкций. Ниже представлены основные технические параметры по каждому виду металлообработки.</p>
+    </div>
+
+    <div class="tbl-wrap">
+      <table class="eqtbl">
+        <caption>Оборудование и технические параметры металлообработки</caption>
+        <thead>
+          <tr>
+            <th>Вид обработки</th>
+            <th>Тип оборудования</th>
+            <th>Максимальные параметры</th>
+            <th>Материалы</th>
+            <th>Точность / стандарт</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="eq-name">Лазерная резка листа</td>
+            <td>Волоконный лазерный станок с ЧПУ</td>
+            <td>Лист до 3000×1500 мм, толщина до 20 мм</td>
+            <td>Сталь, нержавеющая сталь, алюминий, медь</td>
+            <td>±0,1 мм</td>
+          </tr>
+          <tr>
+            <td class="eq-name">Лазерная резка трубы</td>
+            <td>Трубный лазерный станок с ЧПУ</td>
+            <td>Ø 20–200 мм, длина до 6 м</td>
+            <td>Сталь, нержавеющая сталь</td>
+            <td>±0,15 мм</td>
+          </tr>
+          <tr>
+            <td class="eq-name">Гибка металла</td>
+            <td>Листогибочный пресс с ЧПУ</td>
+            <td>Длина гиба до 3100 мм, толщина до 6 мм</td>
+            <td>Сталь, нержавеющая сталь, алюминий</td>
+            <td>±0,5°</td>
+          </tr>
+          <tr>
+            <td class="eq-name">Рубка листа</td>
+            <td>Гильотинные ножницы с ЧПУ</td>
+            <td>Ширина листа до 3000 мм, толщина до 10 мм</td>
+            <td>Чёрный металл</td>
+            <td>±0,5 мм</td>
+          </tr>
+          <tr>
+            <td class="eq-name">Дробеструйная обработка</td>
+            <td>Дробеструйная камера</td>
+            <td>Металлоконструкции длиной до 12 м</td>
+            <td>Сталь, чугун</td>
+            <td>Sa 2.5 (ISO 8501-1)</td>
+          </tr>
+          <tr>
+            <td class="eq-name">Окраска металлоконструкций</td>
+            <td>Покрасочная камера</td>
+            <td>Металлоконструкции длиной до 12 м</td>
+            <td>Стальные металлоконструкции</td>
+            <td>Грунтование и финишное покрытие по системе ЛКМ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ОТРАСЛИ ═══ -->
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Кто нас заказывает</span>
+      <h2 class="section-title">Отрасли и заказчики</h2>
+      <p class="section-desc">Работаем с предприятиями Сургута, ХМАО и Тюменской области.</p>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-item"><div class="ind-ico">⚡</div><div><div class="ind-title">Нефтегаз и энергетика</div><div class="ind-desc">Детали для промысловых объектов, трубопроводов, электросетевых опор.</div></div></div>
+      <div class="ind-item"><div class="ind-ico">🏗️</div><div><div class="ind-title">Промышленное строительство</div><div class="ind-desc">Металлоконструкции зданий: балки, фермы, ригели, связи.</div></div></div>
+      <div class="ind-item"><div class="ind-ico">🏭</div><div><div class="ind-title">Машиностроение</div><div class="ind-desc">Корпусные изделия, детали оснасток, нестандартные заготовки.</div></div></div>
+      <div class="ind-item"><div class="ind-ico">🔩</div><div><div class="ind-title">Субподряд для заводов</div><div class="ind-desc">Аутсорсинг лазерной резки и гибки для сторонних производств.</div></div></div>
+      <div class="ind-item"><div class="ind-ico">🚧</div><div><div class="ind-title">Дорожная инфраструктура</div><div class="ind-desc">Ограждения, мачты освещения, дорожные и навесные конструкции.</div></div></div>
+      <div class="ind-item"><div class="ind-ico">📦</div><div><div class="ind-title">Складское оборудование</div><div class="ind-desc">Стеллажи, ворота, рамные конструкции и металлоизделия под заказ.</div></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ SEO-ТЕКСТ ═══ -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">О металлообработке в Сургуте</span>
+      <h2 class="section-title">Металлообработка на ЧПУ <em>в Сургуте</em> и ХМАО</h2>
+    </div>
+
+    <div class="seo-cols">
+      <div>
+        <h3>Услуги металлообработки для производства и строительства</h3>
+        <p>Металлообработка включает операции по резке, гибке и подготовке металлических деталей перед сборкой и сваркой металлоконструкций. На производстве «СварСиб» в Сургуте выполняется полный цикл обработки металла: лазерная резка листового проката, гибка на листогибочных прессах, рубка листа на гильотине, дробеструйная очистка и промышленная окраска.</p>
+        <p>Оборудование с ЧПУ обеспечивает высокую точность и повторяемость размеров при серийном производстве деталей. Волоконный лазер позволяет вырезать контуры любой сложности с минимальной зоной термического влияния, что упрощает дальнейшую сварку, сборку и подготовку металлоконструкций к монтажу.</p>
+
+        <h3>Какие изделия изготавливаются</h3>
+        <p>Металлообработка применяется при изготовлении закладных деталей, фланцев, крепёжных элементов, технологических корпусов, элементов каркасов зданий, деталей трубопроводных систем и других изделий из листового металла, трубы и профиля. Такие детали используются в строительстве, промышленности, нефтегазовой отрасли, энергетике и машиностроении.</p>
+      </div>
+
+      <div>
+        <h3>Лазерная резка металла и другие операции</h3>
+        <p>Лазерная резка металла востребована там, где требуется точный раскрой листа, высокая скорость обработки и аккуратная кромка без лишней механической доработки. В комплексе с гибкой, рубкой листового металла, дробеструйной обработкой и окраской металлоконструкций это позволяет выполнять заказы по принципу одного производственного цикла — от заготовки до готовой детали или узла.</p>
+        <p>Мы выполняем металлообработку в Сургуте для предприятий ХМАО, Тюменской и Свердловской областей. Работаем как с единичными деталями, так и с серийными заказами для производства, строительства и ремонта металлоконструкций.</p>
+
+        <h3>Как разместить заказ на металлообработку</h3>
+        <p>Для расчёта стоимости отправьте чертежи в формате DXF, DWG или PDF и укажите материал, толщину и количество деталей. Если готовых чертежей нет, можно прислать эскиз с размерами. Наш инженер-технолог подготовит расчёт в течение 1 рабочего дня. Работаем с юридическими лицами и ИП по договору.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FAQ ═══ -->
+<section class="section section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-label">Вопросы и ответы</span>
+      <h2 class="section-title">Часто задаваемые вопросы</h2>
+      <p class="section-desc">Отвечаем на вопросы, которые задают клиенты перед размещением заказа на металлообработку в Сургуте.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open"><div class="faq-q" onclick="tFaq(this)">Какая минимальная партия для заказа металлообработки?<span class="faq-arr">+</span></div><div class="faq-a">Принимаем заказы от 1 детали. Для единичных заказов стоимость рассчитывается с учётом наладки оборудования. При серийном производстве от 50 деталей действуют специальные условия по цене и срокам.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">Работаете ли вы с нержавеющей сталью и алюминием?<span class="faq-arr">+</span></div><div class="faq-a">Да. Лазерная резка — нержавеющая сталь (08Х18Н10, AISI 304, AISI 316), алюминий и чёрный металл. Гибка и рубка — чёрный металл и нержавейка. Для нержавейки используются отдельные оснастки во избежание контаминации.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">В каком формате передавать чертежи для лазерной резки?<span class="faq-arr">+</span></div><div class="faq-a">Предпочтительные форматы — DXF и DWG (AutoCAD), STEP для объёмных деталей. Также принимаем PDF, JPEG, PNG. Нет чертежей — разработаем по эскизу и согласуем до запуска в производство.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">Сколько стоит лазерная резка металла в Сургуте?<span class="faq-arr">+</span></div><div class="faq-a">Зависит от толщины и марки материала, длины реза и объёма. Ориентировочно: от 80 руб/пог. м по чёрному металлу, от 150 руб/пог. м по нержавейке. Точный расчёт бесплатно по чертежам за 1 рабочий день.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">Нужна ли дробеструйная обработка перед покраской?<span class="faq-arr">+</span></div><div class="faq-a">Для конструкций на открытом воздухе — настоятельно рекомендуем. Дробеструйная очистка до Sa 2.5 удаляет окалину и ржавчину, создавая шероховатость для адгезии. Без подготовки срок службы покрытия снижается в 2–3 раза.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">Есть ли доставка готовых изделий по ХМАО?<span class="faq-arr">+</span></div><div class="faq-a">Да, организуем доставку по Сургуту и ХМАО через транспортные компании. Самовывоз: г. Сургут, ул. Промышленная, 20/2. Возможна отправка по всей России.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="tFaq(this)">Работаете ли вы по договору с юридическими лицами?<span class="faq-arr">+</span></div><div class="faq-a">Да, работаем с юридическими лицами и ИП по договору. Полный пакет закрывающих документов: акт, счёт-фактура, УПД. Входим в реестры поставщиков нефтегазовых и строительных компаний ХМАО.</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ ФОРМА ЗАЯВКИ (как на сайте) ═══ -->
+<section class="cta-section" id="cta">
+  <div class="wrap">
+    <div class="cta-grid">
+      <div class="cta-photo">
+        <div class="cta-photo-bg"></div>
+        <div class="cta-photo-placeholder">👨‍🏭</div>
+      </div>
+      <div class="cta-form-block">
+        <div class="cta-form-title">Оставьте заявку</div>
+        <div class="cta-form-sub">для сотрудничества</div>
+        <div class="form-field"><input type="text" placeholder="Имя или организация *"></div>
+        <div class="form-field"><input type="tel" placeholder="Телефон *"></div>
+        <div class="form-field"><input type="email" placeholder="Почта"></div>
+        <div class="form-field"><textarea placeholder="Комментарий"></textarea></div>
+        <div class="form-attach"><span class="form-attach-ico">📎</span> Прикрепить файл (DXF, DWG, PDF, STEP)</div>
+        <button class="btn-submit">Отправить</button>
+        <div class="form-policy">Нажимая кнопку, вы принимаете <a href="#">пользовательское соглашение</a> и <a href="#">политику конфиденциальности</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ DEMO FOOTER ═══ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-nav-title">Навигация</div>
+      <nav class="footer-nav">
+        <a href="#">Металлоконструкции</a>
+        <a href="#">Металлообработка</a>
+        <a href="#">Цены</a>
+        <a href="#">Калькулятор</a>
+        <a href="#">О компании</a>
+        <a href="#">Клиентам</a>
+        <a href="#">Контакты</a>
+      </nav>
+    </div>
+    <div class="footer-logo-block">
+      <div class="footer-logo">свар<span>сиб</span></div>
+      <div class="footer-tagline">ИЗГОТОВЛЕНИЕ МЕТАЛЛОКОНСТРУКЦИЙ И МЕТАЛЛООБРАБОТКА</div>
+      <a href="tel:+73462550583" class="footer-phone">+7 (3462) 55-05-83</a>
+      <a href="#cta" class="btn-footer">Оставить заявку</a>
+    </div>
+    <div class="footer-contacts">
+      <div><strong>Почта</strong><br>op@svarsib.ru</div>
+      <div><strong>Адрес</strong><br>г. Сургут ул. Промышленная, д.20/2</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2015–2026 Сварсиб. Все права защищены.</span>
+    <span><a href="#" style="color:#555;text-decoration:none">Политика конфиденциальности</a></span>
+  </div>
+</footer>
+
+<script>function tFaq(el){el.parentElement.classList.toggle('open')}</script>
+</body>
+</html>
